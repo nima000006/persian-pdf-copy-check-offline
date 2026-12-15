@@ -1,0 +1,62 @@
+%PDF-1.5
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 480 240] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /ToUnicode 6 0 R >>
+endobj
+5 0 obj
+<< /Length 604 >>
+stream
+BT /F1 24 Tf 38 155 Td (Tracking ID:) Tj ET 173 164 2 9 re f 173 155 2 9 re f 179 172 9 2 re f 187 164 2 9 re f 179 155 9 2 re f 178 155 2 9 re f 179 163 9 2 re f 193 172 9 2 re f 201 164 2 9 re f 201 155 2 9 re f 193 155 9 2 re f 193 163 9 2 re f 215 164 2 9 re f 215 155 2 9 re f 206 164 2 9 re f 207 163 9 2 re f 221 172 9 2 re f 229 155 2 9 re f 221 155 9 2 re f 220 164 2 9 re f 221 163 9 2 re f 235 172 9 2 re f 243 155 2 9 re f 235 155 9 2 re f 234 155 2 9 re f 234 164 2 9 re f 235 163 9 2 re f BT /F1 24 Tf 165 155 Td 3 Tr (123456) Tj ET BT /F1 13 Tf 38 112 Td 0 Tr (Synthetic PDF fixture) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Length 423 >>
+stream
+/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
+/CMapName /Fixture def
+/CMapType 2 def
+1 begincodespacerange
+<00> <FF>
+endcodespacerange
+1 beginbfrange
+<20> <7E> <0020>
+endbfrange
+6 beginbfchar
+<31> <0034>
+<32> <0035>
+<33> <0036>
+<34> <0031>
+<35> <0032>
+<36> <0033>
+endbfchar
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000355 00000 n 
+0000001010 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1484
+%%EOF
